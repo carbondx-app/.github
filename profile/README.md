@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/carbondx-app/carbondx/releases/latest"><b>Download</b></a> ·
+  <a href="https://github.com/carbondx-app/carbondx/releases"><b>Download</b></a> ·
   <a href="https://carbondx.app/">Website and live demo</a> ·
   <a href="https://feedback.carbondx.app/">Feedback and ideas</a>
 </p>
